@@ -1,6 +1,3 @@
+# Scientific Q&A Assistant
 
-# Scientific Q&A Assistant 🔬
-
-Simple application that provides scientific answers through text and voice, built using Streamlit and Mistral LLM.
-
-Run with: streamlit run app.py (needs Ollama running with Mistral model)
+A Streamlit app that answers science questions in text and audio. It uses a locally running Mistral model through Ollama.
